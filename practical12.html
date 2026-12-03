@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- Practical 13: CSS Box-Sizing & Layout Card -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Card Layout</title>
+    <style>
+        .card {
+            /* Set sizing models */
+            box-sizing: border-box; 
+            width: 300px;
+            height: auto;
+            border: 2px solid #4CAF50;
+            padding: 20px;
+            margin: 30px auto; /* Centers card on the screen */
+            background-color: #f9f9f9;
+            text-align: center;
+        }
+        .card h2 {
+            margin: 0 0 10px 0;
+            color: #333;
+        }
+        .price {
+            font-size: 24px;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Web Development Course</h2>
+        <p>Complete training on IWT under Expert Educators, Dr. Aman Thakur</p>
+        <div class="price">FREE (Chitkara CSE)</div>
+    </div>
+
+</body>
+</html>

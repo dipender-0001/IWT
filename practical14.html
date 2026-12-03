@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- Practical 15: Media Queries and Relative Sizing -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Media Query Page</title>
+    <style>
+        body {
+            font-size: 16px; /* Relative Base */
+        }
+        .container {
+            width: 80vw; /* Viewport width unit */
+            margin: 0 auto;
+            background-color: lightblue;
+            padding: 2em; /* relative em unit */
+        }
+        
+        /* Media Query for Screen Breakpoints (Mobile device layout) */
+        @media (max-width: 600px) {
+            .container {
+                background-color: lightcoral;
+                width: 95vw;
+            }
+            h1 {
+                font-size: 1.5rem; /* rem relative size */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Responsive Title Text</h1>
+        <p>This layout box updates color and width automatically depending on the width of your browser screen size.</p>
+    </div>
+
+</body>
+</html>

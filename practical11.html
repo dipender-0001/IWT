@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- Practical 12: CSS Selector Specificity & Inheritance -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors Playground</title>
+    <style>
+        /* Element Selector */
+        div {
+            color: gray; /* All divs will inherit this gray color unless overridden */
+        }
+
+        /* Class Selector */
+        .profile-card {
+            border: 2px solid #333;
+            padding: 15px;
+        }
+
+        /* ID Selector */
+        #special-student {
+            background-color: lightyellow;
+            color: black; /* Overrides gray due to higher CSS specificity */
+        }
+
+        /* Attribute Selector */
+        p[data-type="highlight"] {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Combined/Descendant Selector */
+        .profile-card h3 {
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card" id="special-student">
+        <h3>Student: Dipender Verma</h3>
+        <p>I inherit gray text unless overridden.</p>
+        <p data-type="highlight">This paragraph is colored red via an Attribute Selector.</p>
+    </div>
+
+</body>
+</html>

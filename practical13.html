@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- Practical 14: Responsive Flexbox Food Menu -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Menu Catalog</title>
+    <style>
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap; /* Allows wrapping on smaller mobile devices */
+            justify-content: space-around;
+            padding: 20px;
+            background-color: #f7f7f7;
+        }
+        .menu-item {
+            flex: 1 1 200px; /* grow, shrink, baseline basis */
+            margin: 10px;
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 style="text-align:center;">Chitkara Food Canteen Menu</h2>
+
+    <div class="menu-container">
+        <div class="menu-item">
+            <h3>Samosa</h3>
+            <p>Price: ₹15</p>
+        </div>
+        <div class="menu-item">
+            <h3>Aloo Paratha</h3>
+            <p>Price: ₹35</p>
+        </div>
+        <div class="menu-item">
+            <h3>Masala Chai</h3>
+            <p>Price: ₹10</p>
+        </div>
+    </div>
+
+</body>
+</html>

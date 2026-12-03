@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- Practical 17: Transitions & Keyframe Animations -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Animation & Transitions</title>
+    <style>
+        /* Card with Transition effect on hover */
+        .anim-card {
+            width: 150px;
+            padding: 20px;
+            background-color: skyblue;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            text-align: center;
+        }
+        .anim-card:hover {
+            transform: scale(1.15) rotate(5deg);
+            background-color: gold;
+        }
+
+        /* Defining Keyframe Animation */
+        @keyframes pulsing {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); background-color: lightcoral; }
+            100% { transform: scale(1); }
+        }
+        
+        .pulse-box {
+            width: 150px;
+            padding: 20px;
+            margin-top: 50px;
+            text-align: center;
+            border: 2px dashed red;
+            animation: pulsing 2s infinite; /* Repeated infinite animation */
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS Animations Playground</h2>
+    <div class="anim-card">Hover over me!</div>
+    
+    <div class="pulse-box">Auto Pulsing Box</div>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- Practical 6: Simple & Beautifully Centered Registration Form -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Student Registration</title>
+    <style>
+        /* Body styles to center the form on the screen */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Clean and simple centered box */
+        .form-box {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            border: 1px solid #ccc;
+            width: 400px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        /* Simple button styling */
+        button {
+            padding: 8px 15px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Centered Form Container Box -->
+    <div class="form-box">
+        <h2>Student Registration</h2>
+        
+        <form action="#" method="POST">
+            <!-- Text Input -->
+            <p>
+                <label>Full Name:</label><br>
+                <input type="text" name="fullName" placeholder="Enter Full Name" required>
+            </p>
+
+            <!-- Password Input -->
+            <p>
+                <label>Password:</label><br>
+                <input type="password" name="userPass" required>
+            </p>
+
+            <!-- Radio Buttons -->
+            <p>
+                Gender:<br>
+                <input type="radio" id="m" name="gen" value="male" checked> Male
+                <input type="radio" id="f" name="gen" value="female"> Female
+            </p>
+
+            <!-- Dropdown Selector -->
+            <p>
+                <label>Select Branch:</label><br>
+                <select name="branch">
+                    <option value="cse">CSE Core</option>
+                    <option value="ece">ECE</option>
+                </select>
+            </p>
+
+            <!-- Checkbox Buttons -->
+            <p>
+                Subjects Opted:<br>
+                <input type="checkbox" name="sub" value="IWT" checked> IWT<br>
+                <input type="checkbox" name="sub" value="FCS" checked> FCS
+            </p>
+
+            <!-- Text Area -->
+            <p>
+                <label>Address:</label><br>
+                <textarea name="address" rows="3" cols="35"></textarea>
+            </p>
+
+            <!-- Form Action Buttons -->
+            <p>
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Clear</button>
+            </p>
+        </form>
+    </div>
+
+</body>
+</html>

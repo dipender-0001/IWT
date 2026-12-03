@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- Practical 9 & 10: Accessible Portal with Keyboard Navigation -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Student Portal</title>
+</head>
+<body>
+
+    <!-- Semantic Header with Accessible Navigation Links -->
+    <header>
+        <h1>Chitkara Student Portal</h1>
+        <nav aria-label="Main Navigation">
+            <a href="#register" tabindex="1">Register Now</a> | 
+            <a href="#feedback" tabindex="2">Feedback Form</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="register">
+            <h2>Add Student Entry</h2>
+            <!-- Explicit Labels linked to Inputs for screen reader accessibility -->
+            <form action="#" method="POST">
+                <p>
+                    <label for="studentName">Enter Student Name:</label>
+                    <input type="text" id="studentName" name="studentName" required tabindex="3">
+                </p>
+                <p>
+                    <label for="feedbackMsg">Feedback comments:</label><br>
+                    <textarea id="feedbackMsg" name="feedbackMsg" rows="3" tabindex="4"></textarea>
+                </p>
+                <button type="submit" tabindex="5">Submit Details</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>

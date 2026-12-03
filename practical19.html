@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- Practical 19: Clean & Excellent Student Portal Using Bootstrap -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Student Portal - Dipender Verma</title>
+    <!-- Standard Bootstrap 5 CSS Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- 1. BOOTSTRAP NAVBAR (Responsive Navigation) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="#">Chitkara Portal</a>
+            <!-- Toggle Button for Mobile Screens -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#studentNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="studentNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">IWT Lab</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. MAIN PORTAL CONTAINER USING GRID COMPONENTS -->
+    <div class="container my-5">
+        
+        <!-- Welcome Header -->
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-primary">Student Dashboard</h1>
+            <p class="text-muted">Manage your profile, classes, and academic records</p>
+        </div>
+
+        <div class="row">
+            
+            <!-- LEFT COLUMN: Profile Info Card (using Bootstrap Cards) -->
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-header bg-primary text-white py-3">
+                        <h5 class="card-title mb-0">My Academic Profile</h5>
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-title text-dark">Dipender Verma</h4>
+                        <p class="card-subtitle mb-3 text-muted">B.E. Computer Science & Engineering (CSE Core)</p>
+                        <hr>
+                        <p><strong>University:</strong> Chitkara University</p>
+                        <p><strong>Email ID:</strong> dipender1089.becse26@chitkara.edu.in</p>
+                        <p><strong>Teacher Mentor:</strong> Aman Thakur Sir</p>
+                        
+                        <!-- Bootstrap Alert Component for highlights -->
+                        <div class="alert alert-info mb-0" role="alert">
+                            Current Semester: <strong>Semester 1</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN: Simple Registration / Query Form -->
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-header bg-success text-white py-3">
+                        <h5 class="card-title mb-0">Submit Lab Assignment</h5>
+                    </div>
+                    <div class="card-body">
+                        <form action="#" method="POST">
+                            
+                            <!-- Name Field -->
+                            <div class="mb-3">
+                                <label for="studentName" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="studentName" value="Dipender Verma" readonly>
+                            </div>
+
+                            <!-- Subject Selector -->
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject Topic</label>
+                                <select class="form-select" id="subject">
+                                    <option value="iwt" selected>Internet & Web Technologies (IWT)</option>
+                                    <option value="fcs">Foundation of Computer Science (FCS)</option>
+                                    <option value="math">Applied Mathematics</option>
+                                </select>
+                            </div>
+
+                            <!-- Comments TextArea -->
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Lab Query / Message</label>
+                                <textarea class="form-control" id="message" rows="3" placeholder="Enter message details for Aman Thakur Sir..."></textarea>
+                            </div>
+
+                            <!-- Buttons with Bootstrap utility colors -->
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                                <button type="submit" class="btn btn-success me-md-2">Submit File</button>
+                                <button type="reset" class="btn btn-outline-secondary">Clear</button>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- End of Row -->
+
+    </div> <!-- End of Container -->
+
+    <!-- Footer Area -->
+    <footer class="bg-dark text-white-50 text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0">Created by Dipender Verma | Roll Code: 26CSE0106 | Chitkara University</p>
+        </div>
+    </footer>
+
+    <!-- Standard Bootstrap JS Bundle (Required for Navbar responsive menu toggle) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

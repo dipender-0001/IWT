@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<!-- Practical 7: Centered Form with Advanced Chitkara Email Validation -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Secure Student Registration</title>
+    <style>
+        /* Center the box layout on screen */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Modern, clean card border box */
+        .form-box {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+            border: 1px solid #ddd;
+            width: 420px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #004080;
+            margin-bottom: 25px;
+            font-size: 22px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 6px;
+            color: #444;
+            font-size: 14px;
+        }
+
+        /* Clean input style design */
+        input[type="text"],
+        input[type="email"],
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 14px;
+            outline: none;
+            transition: border 0.3s ease;
+        }
+
+        /* Focused Input border color effect */
+        input:focus {
+            border-color: #004080;
+        }
+
+        /* Hint/Helper text style */
+        .help-text {
+            font-size: 11px;
+            color: #666;
+            margin-top: 3px;
+        }
+
+        /* Action Buttons */
+        .btn {
+            background-color: #004080;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            width: 100%;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #002d5a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-box">
+        <h2>Secure Student Portal</h2>
+        
+        <form action="#" method="POST">
+            <!-- Name Field Validation (required, minlength, maxlength) -->
+            <div class="form-group">
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" name="fullName" required minlength="3" maxlength="30" placeholder="e.g. Dipender Verma">
+                <div class="help-text">Must be between 3 to 30 characters.</div>
+            </div>
+
+            <!-- Email Field Validation (Slightly Advanced Pattern for Chitkara domains) -->
+            <div class="form-group">
+                <label for="email">Chitkara Student Email:</label>
+                <input type="email" id="email" name="email" required 
+                       pattern="[a-zA-Z0-9.-]+@chitkara\.edu\.in" 
+                       placeholder="e.g. name@chitkara.edu.in">
+                <div class="help-text">Must end with '@chitkara.edu.in'.</div>
+            </div>
+
+            <!-- Age Field Validation (min, max) -->
+            <div class="form-group">
+                <label for="age">Student Age:</label>
+                <input type="number" id="age" name="age" required min="17" max="25" placeholder="Enter Age">
+                <div class="help-text">Acceptable age group: 17 to 25.</div>
+            </div>
+
+            <!-- Phone Number Pattern Validation (10 digit regular expression pattern) -->
+            <div class="form-group">
+                <label for="phone">Contact Number:</label>
+                <input type="text" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="Enter 10-digit Number">
+                <div class="help-text">Must be exactly 10 digits (e.g. 9876543210).</div>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn">Verify & Register</button>
+        </form>
+    </div>
+
+</body>
+</html>

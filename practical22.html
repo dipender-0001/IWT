@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!-- Practical 24: Comprehensive Portfolio & Registration Mini-Project -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dipender Verma | Mini Project Portal</title>
+    <!-- Bootstrap CDN Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Custom CSS to polish the layout styles */
+        .hero-section {
+            background: linear-gradient(135deg, #004080 0%, #008080 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .feature-box {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Responsive Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Dipender's Portal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Syllabus</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Register/Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold">First Year CSE Core Portal</h1>
+            <p class="lead">Exploring advanced concepts of Internet and Web Technologies (IWT)</p>
+            <a href="#contact" class="btn btn-warning btn-lg mt-3 fw-bold text-dark">Enroll Today</a>
+        </div>
+    </div>
+
+    <!-- Main Course Section -->
+    <div class="container my-5" id="courses">
+        <h2 class="text-center mb-5">Our Course Layout Grid</h2>
+        <div class="row g-4">
+            <!-- Box 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="feature-box p-4 text-center border h-100">
+                    <h4 class="text-primary">IWT Lectures</h4>
+                    <p>Web structural designs with HTML5, CSS3 styling, and Bootstrap grids guided by Aman Thakur Sir.</p>
+                </div>
+            </div>
+            <!-- Box 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="feature-box p-4 text-center border h-100">
+                    <h4 class="text-primary">FCS Concepts</h4>
+                    <p>Computer science foundations, flowcharts, data types, and logical execution workflows.</p>
+                </div>
+            </div>
+            <!-- Box 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="feature-box p-4 text-center border h-100">
+                    <h4 class="text-primary">Mathematics</h4>
+                    <p>Developing logical algorithms and critical problem-solving capabilities.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Registration & Feedback Form section -->
+    <div class="bg-light py-5" id="contact">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-7">
+                    <div class="card p-4 shadow">
+                        <h3 class="text-center text-primary mb-4">Registration Portal</h3>
+                        <form action="#" method="POST">
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Name</label>
+                                <input type="text" class="form-control" value="Dipender Verma" readonly>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Email Address</label>
+                                <input type="email" class="form-control" value="dipender1089.becse26@chitkara.edu.in" readonly>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">University Branch</label>
+                                <input type="text" class="form-control" value="Chitkara University - CSE Core" readonly>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Message or Feedback</label>
+                                <textarea class="form-control" rows="3" placeholder="Enter suggestions for web layouts..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-success w-100 fw-bold">Submit Form</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white-50 text-center py-4">
+        <div class="container">
+            <p class="m-0">Student: Dipender Verma | Class: CSE Core | Chitkara University</p>
+            <p class="small text-secondary m-0">Submitted in compliance with IWT (26CSE0106) Lab Practicals</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Javascript bundle file for interaction actions -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

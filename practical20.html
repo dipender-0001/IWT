@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!-- Practical 21: Responsive Media & Performance Optimization Page -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Tech Fest | Optimized Gallery</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fafafa;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #222;
+            margin-bottom: 30px;
+        }
+
+        /* Responsive Grid for Images */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Responsive and performance optimized image styles */
+        .gallery-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover; /* Keeps aspect ratio correct */
+            display: block;
+            /* REMOVED: 'loading: lazy;' from CSS */
+        }
+
+        .card-info {
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Chitkara Tech Fest - Event Gallery</h2>
+
+    <div class="gallery">
+        <!-- Card 1 (Corrected with loading="lazy" attribute) -->
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&auto=format&fit=crop" alt="Coding Hackathon" loading="lazy">
+            <div class="card-info">
+                <h3>Coding Hackathon</h3>
+                <p>Students solving logical problems under IWT rules.</p>
+            </div>
+        </div>
+
+        <!-- Card 2 (Corrected with loading="lazy" attribute) -->
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=500&auto=format&fit=crop" alt="Gaming Arena" loading="lazy">
+            <div class="card-info">
+                <h3>Gaming Arena</h3>
+                <p>LAN and multiplayer setup in main block.</p>
+            </div>
+        </div>
+
+        <!-- Card 3 (Corrected with loading="lazy" attribute) -->
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=500&auto=format&fit=crop" alt="Web Workshop" loading="lazy">
+            <div class="card-info">
+                <h3>Web Seminar</h3>
+                <p>Learning deployment tricks using GitHub Pages.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!-- Practical 23: Website Maintenance Portal (Clean & Simple) -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Maintenance Portal - Dipender Verma</title>
+    <style>
+        /* Centers the whole content box on screen */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Clean and beautiful dashboard card */
+        .maintenance-card {
+            background-color: #ffffff;
+            width: 440px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+            border-left: 6px solid #008080; /* Teal primary indicator line */
+        }
+
+        h2 {
+            color: #0b2545;
+            margin-bottom: 5px;
+            font-size: 22px;
+        }
+
+        .meta-text {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #eee;
+            margin: 15px 0;
+        }
+
+        /* Bullet status indicators */
+        .status-list {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .status-list li {
+            font-size: 14px;
+            padding: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #f9f9f9;
+        }
+
+        .status-list li strong {
+            color: #333;
+        }
+
+        /* Clean status badges */
+        .badge-green {
+            background-color: #e2f0d9;
+            color: #385723;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 12px;
+            border: 1px solid #385723;
+        }
+
+        .badge-blue {
+            background-color: #e6f2f2;
+            color: #004d4d;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 12px;
+            border: 1px solid #004d4d;
+        }
+
+        /* Simple footer credits */
+        .footer-text {
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Centered Card Container -->
+    <div class="maintenance-card">
+        <h2>Website Maintenance Portal</h2>
+        <p class="meta-text">System Audit Status & Verification Logs</p>
+        <hr>
+
+        <ul class="status-list">
+            <li>
+                <span><strong>Broken Links Check:</strong></span>
+                <span class="badge-green">0 Broken Links</span>
+            </li>
+            <li>
+                <span><strong>HTML5 / CSS3 Validation:</strong></span>
+                <span class="badge-green">W3C Validated</span>
+            </li>
+            <li>
+                <span><strong>Responsive Layout:</strong></span>
+                <span class="badge-blue">Tested (Mobile/PC)</span>
+            </li>
+            <li>
+                <span><strong>Server Deployment:</strong></span>
+                <span class="badge-blue">GitHub Pages Live</span>
+            </li>
+        </ul>
+
+        <hr>
+        <p style="font-size: 13px; color: #555; line-height: 1.5; background-color: #fcfcfc; padding: 10px; border-radius: 4px;">
+            📢 <strong>Maintenance Task:</strong> Regular audits check code quality and compatibility of webpage components under <strong>Aman Thakur Sir's</strong> directions.
+        </p>
+
+        <div class="footer-text">
+            Created by Dipender Verma | Branch CSE 
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 11 - CSS Styling Methods</title>
+    
+    <!-- INTERNAL CSS: Super easy to read and understand -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgrey;
+            margin: 20px;
+        }
+
+        /* ID Selector */
+        #main-heading {
+            color: blue;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .student-details {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Element Selector */
+        p {
+            color: black;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Using ID Selector -->
+    <h1 id="main-heading">My CSS Practical Webpage</h1>
+    <hr>
+
+    <!-- Using Class Selector -->
+    <p class="student-details">Name: Dipender Verma</p>
+    <p class="student-details">Branch: CSE Core, Chitkara University</p>
+    <p class="student-details">Teacher: Aman Thakur Sir</p>
+
+    <!-- Using Element Selector -->
+    <p>
+        In this lab, we are demonstrating three types of CSS styling methods. This paragraph is formatted using Internal CSS selectors defined inside the head tag.
+    </p>
+
+    <!-- INLINE CSS: Directly applied on the HTML element -->
+    <p style="background-color: yellow; color: red; padding: 10px; border: 1px solid black;">
+        <strong>Inline CSS Demo:</strong> This warning block has inline styling applied directly to this tag!
+    </p>
+
+</body>
+</html>

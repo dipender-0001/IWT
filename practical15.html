@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- Practical 16: Pseudo-Classes & Pseudo-Elements -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pseudo-classes Demonstration</title>
+    <style>
+        /* Pseudo-Class (hover action) */
+        button:hover {
+            background-color: darkgreen;
+            color: #fff;
+            cursor: pointer;
+        }
+        
+        /* Pseudo-Element ::before */
+        p::before {
+            content: "🔥 IMPORTANT NOTE: ";
+            font-weight: bold;
+            color: red;
+        }
+
+        /* Pseudo-Element ::after */
+        p::after {
+            content: " [Check Syllabus Documents]";
+            font-style: italic;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Hover Action and Pseudo Insertion</h2>
+    <p>Always practice regular updates to your project folder structures.</p>
+    <button>Hover Mouse Over Me!</button>
+
+</body>
+</html>
